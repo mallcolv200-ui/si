@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>¿Quieres ser mi novia? ??</title>
+    <title>Â¿Quieres ser mi novia? ??</title>
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
     <style>
         body {
@@ -97,15 +97,15 @@
         let escalaSi = 1;
         let intentosNo = 0;
 
-        // Función para mover el botón "No" y agrandar el "Sí"
+        // FunciÃ³n para mover el botÃ³n "No" y agrandar el "SÃ­"
         function huir() {
             intentosNo++;
             
-            // Agrandar el botón SI
+            // Agrandar el botÃ³n SI
             escalaSi += 0.5; 
             btnSi.style.transform = `translateX(-50%) scale(${escalaSi})`;
 
-            // Mover el botón NO a una posición aleatoria
+            // Mover el botÃ³n NO a una posiciÃ³n aleatoria
             const x = Math.random() * (window.innerWidth - 100);
             const y = Math.random() * (window.innerHeight - 50);
             
@@ -113,16 +113,16 @@
             btnNo.style.left = x + "px";
             btnNo.style.top = y + "px";
 
-            // Cambiar el texto de la pregunta según los intentos
-            if (intentosNo === 5) pregunta.innerText = "¿Segura? ??";
-            if (intentosNo === 10) pregunta.innerText = "Piénsalo bien... ??";
-            if (intentosNo === 15) pregunta.innerText = "Ya no tienes opción ??";
+            // Cambiar el texto de la pregunta segÃºn los intentos
+            if (intentosNo === 5) pregunta.innerText = "Â¿Segura? ??";
+            if (intentosNo === 10) pregunta.innerText = "PiÃ©nsalo bien... ??";
+            if (intentosNo === 15) pregunta.innerText = "Ya no tienes opciÃ³n ??";
         }
 
         btnNo.addEventListener('mouseover', huir);
         btnNo.addEventListener('click', huir);
 
-        // Acción al presionar SÍ
+        // AcciÃ³n al presionar SÃ
         btnSi.addEventListener('click', () => {
             contenido.style.display = 'none';
             mensajeFinal.style.display = 'block';
